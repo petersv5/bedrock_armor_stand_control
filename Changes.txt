@@ -5,3 +5,7 @@ rev 1.0
 rev 1.1
 -------
 - The "locked" status controls both invulnerability and equipment slot interactions
+
+rev 0.9
+-------
+- Backport from 26.3 to 1.21.11
